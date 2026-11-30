@@ -50,6 +50,12 @@ KeyboardKit requires Android 7.0 (API 24) or later, Java 17, and Kotlin 2.3 or l
 
 
 
+## iOS
+
+KeyboardKit is also available for [iOS][iOS].
+
+
+
 ## Getting Started
 
 The easiest way to set up KeyboardKit is to first create a `KeyboardApp` value for your app:
@@ -195,9 +201,9 @@ KeyboardKit is closed-source. See the [LICENSE][License] file for more info.
 [Website]: https://keyboardkit.com
 [Bluesky]: https://bsky.app/profile/keyboardkit.bsky.social
 [Mastodon]: https://techhub.social/@keyboardkit
-[Sponsors]: https://github.com/sponsors/danielsaidi
 
 [About]: https://keyboardkit.com/about
+[iOS]: https://github.com/keyboardkit/keyboardkit
 [KeyboardKit-App]: https://keyboardkit.com/app
 
 [Pro]: https://keyboardkit.com/pro
