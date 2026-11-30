@@ -138,7 +138,6 @@ KeyboardKit has a free keyboard engine, while [KeyboardKit Pro][Pro] unlocks [11
 * 📋 [Clipboard][Clipboard] - Create custom clips and integrate with the system clipboard.
 * 🎤 [Dictation][Dictation] - Trigger dictation from the keyboard.
 * 😀 [Emojis][Emojis] - Emoji models, an emoji keyboard, etc.
-* ⌨️ [External][External] - Detect if an external keyboard is connected.
 * 🔉 [Feedback][Feedback] - Trigger audio & haptic feedback with ease.
 * 𝒜 [Fonts][Fonts] - Type with other fonts than the standard system font.
 * 🏠 [Host][Host] - Identify and open the host application.
@@ -159,26 +158,25 @@ KeyboardKit has a free keyboard engine, while [KeyboardKit Pro][Pro] unlocks [11
 
 The [online documentation][Documentation] has a [getting started guide][Getting-Started], [feature articles][Feature-Articles], code samples, [developer guides][Developer-Guides], etc.
 
+> [!NOTE]
+> We are still working on the Android documentation. Until it's done, please see the iOS documentation, which refers to the very similar iOS APIs.
+
 
 
 ## Demo App
 
 The `Demo` folder has a demo app that shows how to set up a main app and its keyboard extension, show keyboard status, provide in-app settings, link to system settings, apply custom styles, etc.
 
-> [!IMPORTANT]
-> The demo isn't code signed and can therefore not use an App Group to sync settings between the app and its keyboards. As such, the `KeyboardPro` keyboard has keyboard settings in the keyboard as well.
-
-
 
 ## KeyboardKit App
 
-The [KeyboardKit app][KeyboardKit-App] on the App Store lets you download and try KeyboardKit without having to write any code.
+The [KeyboardKit app][KeyboardKit-App] on the App Store lets you download and try KeyboardKit without having to write any code. We are looking into creating an Android version for the Play Store.
 
 
 
 ## Contact
 
-Feel free to reach out if you have questions or if you want to contribute in any way:
+Feel free to reach out if you have questions, and follow our blog and social media accounts for the latest news:
 
 * Website: [keyboardkit.com][Website]
 * E-mail: [info@keyboardkit.com][Email]

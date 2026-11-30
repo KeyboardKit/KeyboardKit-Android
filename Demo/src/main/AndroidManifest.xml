@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:tools="http://schemas.android.com/tools">
+
+    <!-- Lets the keyboard record audio for dictation. -->
+    <uses-permission android:name="android.permission.RECORD_AUDIO" />
+    <!-- Lets the demo keyboard search for GIFs. -->
+    <uses-permission android:name="android.permission.INTERNET" />
+
+    <application
+        android:icon="@mipmap/ic_launcher"
+        android:allowBackup="true"
+        android:label="@string/app_name"
+        android:supportsRtl="true"
+        tools:targetApi="37">
+        <!-- Replace the SDK keyboard with the demo keyboard, which replaces some services. -->
+        <service
+            android:name="com.keyboardkit.service.KeyboardService"
+            tools:node="remove" />
+        <service
+            android:name="com.keyboardkit.demo.DemoKeyboardService"
+            android:exported="true"
+            android:permission="android.permission.BIND_INPUT_METHOD"
+            android:directBootAware="true"
+            android:label="KeyboardKit">
+            <intent-filter>
+                <action android:name="android.view.InputMethod" />
+            </intent-filter>
+            <meta-data
+                android:name="android.view.im"
+                android:resource="@xml/demo_method" />
+        </service>
+        <!-- The app handles keyboard insets itself, so the system must resize the window instead of panning it. -->
+        <activity
+            android:theme="@style/AppTheme.ColoredWindow"
+            android:name="com.keyboardkit.demo.MainActivity"
+            android:exported="true"
+            android:windowSoftInputMode="adjustResize">
+            <intent-filter>
+                <action android:name="android.intent.action.MAIN" />
+                <category android:name="android.intent.category.LAUNCHER" />
+            </intent-filter>
+        </activity>
+        <!-- The system opens this activity from its keyboard settings, see demo_method.xml. -->
+        <activity
+            android:theme="@style/AppTheme.ColoredWindow"
+            android:name="com.keyboardkit.demo.DemoSettingsActivity"
+            android:exported="true"
+            android:label="@string/settings_title"
+            android:windowSoftInputMode="adjustResize" />
+    </application>
+</manifest>

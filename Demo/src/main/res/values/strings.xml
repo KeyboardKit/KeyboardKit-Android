@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">KeyboardKit</string>
+    <string name="settings_title">KeyboardKit settings</string>
+    <string name="text_field_plain">Plain text</string>
+    <string name="text_field_email">Email</string>
+    <string name="text_field_number_pad">Number Pad</string>
+    <string name="text_field_url">URL</string>
+    <string name="text_field_web_search">Web Search</string>
+    <string name="text_field_multiline">Multiline</string>
+    <string name="button_done">Done</string>
+    <string name="menu_languages">Languages</string>
+    <string name="menu_autocomplete">Autocomplete</string>
+    <string name="menu_feedback">Feedback</string>
+    <string name="menu_fonts">Fonts</string>
+    <string name="menu_themes">Themes</string>
+    <string name="menu_text_input">Text Input</string>
+    <string name="menu_read_full_document">Read Full Document</string>
+    <string name="menu_host_app">Host App</string>
+    <string name="menu_open_app">Open App</string>
+    <string name="menu_experiments">Experiments</string>
+    <string name="menu_open_website">Open Website</string>
+    <string name="menu_close_menu">Close Menu</string>
+</resources>
