@@ -120,9 +120,65 @@ To use the keyboard, enable it in the system's keyboard settings, which most hav
 
 
 
+
+
+
+
+## Features
+
+KeyboardKit has a free keyboard engine, while [KeyboardKit Pro][Pro] unlocks [110+ locales][Localization] and more powerful features:
+
+* 🌱 [Essentials][Essentials] - Essential utilities, models, services & views.
+* ⌨️ [Essentials - KeyboardView][Essentials-KeyboardView] - Render a native-looking, fully customizable keyboard.
+* 💥 [Actions][Actions] - Trigger & handle keyboard-related actions.
+* 🤖 [AI][AI] - Features that are needed by AI-based keyboards.
+* 📱 [App][App] - App-specific utilities, settings, screens, etc.
+* 💡 [Autocomplete][Autocomplete] - Autocomplete and autocorrect as the user types.
+* 🗯 [Callouts][Callouts] - Show input & secondary action callouts.
+* 📋 [Clipboard][Clipboard] - Create custom clips and integrate with the system clipboard.
+* 🎤 [Dictation][Dictation] - Trigger dictation from the keyboard.
+* 😀 [Emojis][Emojis] - Emoji models, an emoji keyboard, etc.
+* ⌨️ [External][External] - Detect if an external keyboard is connected.
+* 🔉 [Feedback][Feedback] - Trigger audio & haptic feedback with ease.
+* 𝒜 [Fonts][Fonts] - Type with other fonts than the standard system font.
+* 🏠 [Host][Host] - Identify and open the host application.
+* 🔣 [Layout][Layout] - A dynamic, customizable keyboard layout engine.
+* 🌐 [Localization][Localization] - Locale-specific utilities for all supported locales.
+* 🗺️ [Navigation][Navigation] - Open urls and other apps from the keyboard.
+* 👁 [Previews][Previews] - Keyboard & theme previews for in-app use.
+* 📄 [Proxy][Proxy] - Extend the text document proxy with more capabilities.
+* ⚙️ [Settings][Settings] - Sync keyboard settings across targets, and link to System Settings.
+* 🩺 [Status][Status] - Detect if a keyboard is enabled, has full access, etc.
+* 🎨 [Styling][Styling] - Style your keyboard to great extent.
+* 📝 [Text Input][Text-Input] - Keyboard text input fields, Vietnamese & Korean support, etc.
+* 🍭 [Themes][Themes] - A theme engine with many pre-defined themes.
+
+
+
+## Documentation
+
+The [online documentation][Documentation] has a [getting started guide][Getting-Started], [feature articles][Feature-Articles], code samples, [developer guides][Developer-Guides], etc.
+
+
+
+## Demo App
+
+The `Demo` folder has a demo app that shows how to set up a main app and its keyboard extension, show keyboard status, provide in-app settings, link to system settings, apply custom styles, etc.
+
+> [!IMPORTANT]
+> The demo isn't code signed and can therefore not use an App Group to sync settings between the app and its keyboards. As such, the `KeyboardPro` keyboard has keyboard settings in the keyboard as well.
+
+
+
+## KeyboardKit App
+
+The [KeyboardKit app][KeyboardKit-App] on the App Store lets you download and try KeyboardKit without having to write any code.
+
+
+
 ## Contact
 
-Feel free to reach out if you have questions or feedback:
+Feel free to reach out if you have questions or if you want to contribute in any way:
 
 * Website: [keyboardkit.com][Website]
 * E-mail: [info@keyboardkit.com][Email]
@@ -141,9 +197,41 @@ KeyboardKit is closed-source. See the [LICENSE][License] file for more info.
 [Website]: https://keyboardkit.com
 [Bluesky]: https://bsky.app/profile/keyboardkit.bsky.social
 [Mastodon]: https://techhub.social/@keyboardkit
+[Sponsors]: https://github.com/sponsors/danielsaidi
 
 [About]: https://keyboardkit.com/about
+[KeyboardKit-App]: https://keyboardkit.com/app
+
 [Pro]: https://keyboardkit.com/pro
-[KeyboardKit-iOS]: https://github.com/KeyboardKit/KeyboardKit
-[Binaries]: https://github.com/KeyboardKit/KeyboardKit-Binaries/releases
-[License]: LICENSE
+[Documentation]: https://docs.keyboardkit.com
+[License]: https://github.com/KeyboardKit/KeyboardKit/blob/master/LICENSE
+
+[Getting-Started]: https://docs.keyboardkit.com/documentation/keyboardkit/getting-started-article
+[Essentials]: https://docs.keyboardkit.com/documentation/keyboardkit/essentials-article
+[Essentials-KeyboardView]: https://docs.keyboardkit.com/documentation/keyboardkit/essentials-keyboardview
+[Developer-Guides]: https://docs.keyboardkit.com/documentation/keyboardkit/developer-articles
+[Feature-Articles]: https://docs.keyboardkit.com/documentation/keyboardkit/features-articles
+
+[Actions]: https://docs.keyboardkit.com/documentation/keyboardkit/actions-article
+[AI]: https://docs.keyboardkit.com/documentation/keyboardkit/ai-article
+[App]: https://docs.keyboardkit.com/documentation/keyboardkit/app-article
+[Autocomplete]: https://docs.keyboardkit.com/documentation/keyboardkit/autocomplete-article
+[Buttons]: https://docs.keyboardkit.com/documentation/keyboardkit/buttons-article
+[Callouts]: https://docs.keyboardkit.com/documentation/keyboardkit/callouts-article
+[Clipboard]: https://docs.keyboardkit.com/documentation/keyboardkit/clipboard-article
+[Dictation]: https://docs.keyboardkit.com/documentation/keyboardkit/dictation-article
+[Emojis]: https://docs.keyboardkit.com/documentation/keyboardkit/emojis-article
+[External]: https://docs.keyboardkit.com/documentation/keyboardkit/external-keyboards-article
+[Feedback]: https://docs.keyboardkit.com/documentation/keyboardkit/feedback-article
+[Fonts]: https://docs.keyboardkit.com/documentation/keyboardkit/fonts-article
+[Host]: https://docs.keyboardkit.com/documentation/keyboardkit/host-article
+[Layout]: https://docs.keyboardkit.com/documentation/keyboardkit/layout-article
+[Localization]: https://docs.keyboardkit.com/documentation/keyboardkit/localization-article
+[Navigation]: https://docs.keyboardkit.com/documentation/keyboardkit/navigation-article
+[Previews]: https://docs.keyboardkit.com/documentation/keyboardkit/previews-article
+[Proxy]: https://docs.keyboardkit.com/documentation/keyboardkit/proxy-article
+[Settings]: https://docs.keyboardkit.com/documentation/keyboardkit/settings-article
+[Status]: https://docs.keyboardkit.com/documentation/keyboardkit/status-article
+[Styling]: https://docs.keyboardkit.com/documentation/keyboardkit/styling-article
+[Text-Input]: https://docs.keyboardkit.com/documentation/keyboardkit/textinput-article
+[Themes]: https://docs.keyboardkit.com/documentation/keyboardkit/themes-article
