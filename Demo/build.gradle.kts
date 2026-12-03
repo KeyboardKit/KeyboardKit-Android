@@ -38,6 +38,7 @@ android {
 
 dependencies {
     implementation("com.keyboardkit:keyboardkit:0.1.0")
+    implementation("com.keyboardkit:keyboardkit-autocomplete-plugin:0.1.0")
 
     implementation("androidx.activity:activity-compose:1.13.0")
     implementation("androidx.core:core-splashscreen:1.2.0")

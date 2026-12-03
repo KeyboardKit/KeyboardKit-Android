@@ -29,7 +29,7 @@ class DemoSettingsActivity : ComponentActivity() {
         enableEdgeToEdge(statusBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT), navigationBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT))
         super.onCreate(savedInstanceState)
         setContent {
-            KkTheme { KeyboardAppView(KeyboardApp.keyboardKitDemo) { DemoSettingsScreen(onBack = ::finish) } }
+            KkTheme { KeyboardAppView(KeyboardApp.keyboardKitDemo, autocompleteEngine = DemoAutocompleteEngine.shared(this)) { DemoSettingsScreen(onBack = ::finish) } }
         }
     }
 }

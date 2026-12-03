@@ -63,7 +63,7 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge(statusBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT), navigationBarStyle = SystemBarStyle.auto(Color.TRANSPARENT, Color.TRANSPARENT))
         super.onCreate(savedInstanceState)
         setContent {
-            KkTheme { KeyboardAppView(KeyboardApp.keyboardKitDemo) { DemoHomeScreen() } }
+            KkTheme { KeyboardAppView(KeyboardApp.keyboardKitDemo, autocompleteEngine = DemoAutocompleteEngine.shared(this)) { DemoHomeScreen() } }
         }
     }
 }
