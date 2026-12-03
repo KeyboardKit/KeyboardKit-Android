@@ -18,10 +18,10 @@ dependencyResolutionManagement {
         google()
         mavenCentral()
 
-        // KeyboardKit is attached to the KeyboardKit-Binaries releases. See the README for more info.
+        // KeyboardKit is attached to the KeyboardKit-Android releases. See the README for more info.
         exclusiveContent {
             forRepository {
-                ivy("https://github.com/KeyboardKit/KeyboardKit-Binaries/releases/download") {
+                ivy("https://github.com/KeyboardKit/KeyboardKit-Android/releases/download") {
                     patternLayout { artifact("[revision]/[artifact].[ext]") }
                     metadataSources { gradleMetadata() }
                 }

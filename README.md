@@ -25,7 +25,7 @@ dependencyResolutionManagement {
         mavenCentral()
         exclusiveContent {
             forRepository {
-                ivy("https://github.com/KeyboardKit/KeyboardKit/releases/download") {
+                ivy("https://github.com/KeyboardKit/KeyboardKit-Android/releases/download") {
                     patternLayout { artifact("[revision]/[artifact].[ext]") }
                     metadataSources { gradleMetadata() }
                 }
