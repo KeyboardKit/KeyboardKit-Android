@@ -7,16 +7,16 @@
 
 KeyboardKit lets you create amazing [custom keyboards][About] with a few lines of code, using Kotlin & Jetpack Compose.
 
-This is the Android version of [KeyboardKit][KeyboardKit-iOS]. It can be extended with [KeyboardKit Pro][Pro], which unlocks Pro features, like 110+ locales, autocomplete, an emoji keyboard, themes, and much more.
+This is an Android version of [KeyboardKit][KeyboardKit-iOS]. It can be extended with [KeyboardKit Pro][Pro], which unlocks Pro features, like 110+ locales, autocomplete, dictation, an emoji keyboard, themes, and much more.
 
-> [!IMPORTANT]
-> KeyboardKit for Android is in alpha. Its versions follow KeyboardKit for iOS, but APIs may change while in alpha.
+> [!NOTE]
+> KeyboardKit for Android is in beta. It has full feature parity with iOS, but APIs may change while it is in beta.
 
 
 
 ## Installation
 
-KeyboardKit's release binaries are attached to [KeyboardKit-Binaries][Binaries] releases, together with the iOS binaries of the same version. An Ivy repository points to the release downloads to your `settings.gradle.kts`:
+KeyboardKit's release binaries are attached to releases in this repository. An Ivy repository points to the release downloads to your `settings.gradle.kts`:
 
 ```kotlin
 dependencyResolutionManagement {
@@ -25,7 +25,7 @@ dependencyResolutionManagement {
         mavenCentral()
         exclusiveContent {
             forRepository {
-                ivy("https://github.com/KeyboardKit/KeyboardKit-Binaries/releases/download") {
+                ivy("https://github.com/KeyboardKit/KeyboardKit/releases/download") {
                     patternLayout { artifact("[revision]/[artifact].[ext]") }
                     metadataSources { gradleMetadata() }
                 }
@@ -40,19 +40,16 @@ Then add KeyboardKit to your app's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.keyboardkit:keyboardkit:11.3.2")
+    implementation("com.keyboardkit:keyboardkit:0.1.0")
 }
 ```
 
 `com.keyboardkit:keyboardkit` depends on `com.keyboardkit:keyboardkit-core`, which Gradle auto-resolves.
 
-KeyboardKit requires Android 7.0 (API 24) or later, Java 17, and Kotlin 2.3 or later.
 
+## Supported Platforms
 
-
-## iOS
-
-KeyboardKit is also available for [iOS][iOS].
+KeyboardKit requires Android 7.0 (API 24) or later, Java 17, and Kotlin 2.3 or later. The SDK is also available for [iOS][KeyboardKit-iOS].
 
 
 
@@ -68,6 +65,7 @@ val KeyboardApp.Companion.myApp: KeyboardApp
     get() = KeyboardApp(
         name = "My Keyboard",
         licenseType = LicenseType.Gumroad("your-key-here"),  // Needed for KeyboardKit Pro!
+        ...
     )
 ```
 
@@ -122,11 +120,7 @@ KeyboardKit registers its own `KeyboardService` as a custom keyboard. Replace it
 
 The `@xml/method` resource describes the keyboard to the system, and comes with KeyboardKit. You can add your own `res/xml` file to define subtypes and a settings activity.
 
-To use the keyboard, enable it in the system's keyboard settings, which most have under **Settings > System > Languages & input**. Then switch to it with the keyboard switcher.
-
-
-
-
+To use the keyboard, enable it in the system's keyboard settings, which most have under **Settings > System > Languages & Input**, then switch to it with the keyboard switcher.
 
 
 
@@ -165,7 +159,7 @@ KeyboardKit has a free keyboard engine, while [KeyboardKit Pro][Pro] unlocks [11
 The [online documentation][Documentation] has a [getting started guide][Getting-Started], [feature articles][Feature-Articles], code samples, [developer guides][Developer-Guides], etc.
 
 > [!NOTE]
-> We are still working on the Android documentation. Until it's done, please see the iOS documentation, which refers to the very similar iOS APIs.
+> We're still working on the Android SDK documentation. Until it's done, please see the [iOS SDK documentation][Documentation], which has very similar APIs.
 
 
 
@@ -176,7 +170,7 @@ The `Demo` folder has a demo app that shows how to set up a main app and its key
 
 ## KeyboardKit App
 
-The [KeyboardKit app][KeyboardKit-App] on the App Store lets you download and try KeyboardKit without having to write any code. We are looking into creating an Android version for the Play Store.
+The [KeyboardKit app][KeyboardKit-App] on the App Store lets you try KeyboardKit without having to write any code. We're looking into creating an Android version for the Play Store.
 
 
 
@@ -203,8 +197,8 @@ KeyboardKit is closed-source. See the [LICENSE][License] file for more info.
 [Mastodon]: https://techhub.social/@keyboardkit
 
 [About]: https://keyboardkit.com/about
-[iOS]: https://github.com/keyboardkit/keyboardkit
 [KeyboardKit-App]: https://keyboardkit.com/app
+[KeyboardKit-iOS]: https://github.com/keyboardkit/keyboardkit
 
 [Pro]: https://keyboardkit.com/pro
 [Documentation]: https://docs.keyboardkit.com
