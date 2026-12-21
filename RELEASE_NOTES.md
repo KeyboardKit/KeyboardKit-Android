@@ -22,23 +22,27 @@ This document covers the current major version. See older versions for older rel
 
 ### 🌱 Essentials
 
-* `KeyboardSettings` has a new `spacebarLongPressDelay` setting that defines how long to press space to trigger a long press.
-* `KeyboardSettingsScreen` has a new long press delay stepper in its spacebar section.
+* `KeyboardSettings` has a new `.spacebarLongPressDelay` setting that sets the delay for its long press action.
+* `KeyboardSettingsScreen` has a new long press delay stepper in its spacebar section, after the action picker.
+* `LongPressEffect` has a new `timeout` parameter that can be used to customize the long press delay.
+* `timeoutLongPress` is now 500 milliseconds instead of 400, to match the iOS version.
+
+### ♿️ Accessibility
+
+* `KeyboardAccessibilitySettingsScreen` has a new "long press" section with action callout and spacebar delays.
+
+### 📱 App
+
+* `KeyboardAppHomeScreen` now links to the new `KeyboardCalloutSettingsScreen`.
+* `KeyboardAppHomeScreenVisibility` now has new, nested types for each section.
+* `KeyboardAppHomeScreenVisibility` has replaced its `Boolean`-based section parameters with these types.
 
 ### 💬 Callouts
 
-* `KeyboardCalloutSettings` has a new `actionCalloutDelay` setting that defines how long to press a key to show an action callout.
-* `KeyboardCalloutSettings.actionCalloutDelay` is used as long press delay for all keys except space, and is by default 0.5 seconds.
-* `KeyboardCalloutSettings` has a new `isActionCalloutEnabled` setting that can be used to disable action callouts.
-* `KeyboardCalloutSettingsScreen` is a new screen that can be used to manage callout settings.
-* `KeyboardAppHomeScreen` now links to the new `KeyboardCalloutSettingsScreen`.
-* `KeyboardAppHomeScreenVisibility` has new, nested types for each section, e.g. `FeatureSettingsSection`.
-* `KeyboardAppHomeScreenVisibility` section properties now use these types instead of `Boolean`.
-* `KeyboardAccessibilitySettingsScreen` has a new long press section with the action callout and spacebar delays.
-* `KeyboardAccessibilitySettingsScreen` now uses a "Buttons" title for its first section.
-* `KeyboardLocalization` has a new `callouts` property with localized callout texts.
-* `LongPressEffect` has a new `timeout` parameter.
-* `timeoutLongPress` is now 500 milliseconds instead of 400, like on iOS.
+* `KeyboardCalloutSettings` has a new `.actionCalloutDelay` setting that sets the delay for the action callout.
+* `KeyboardCalloutSettings` has a new `.isActionCalloutEnabled` setting that can be used to disable the callout.
+* `KeyboardCalloutSettings` `.actionCalloutDelay` is used as the long press delay for all keys except space.
+* `KeyboardCalloutSettingsScreen` is a new settings screen that can be used to manage input and action callout settings.
 
 
 
