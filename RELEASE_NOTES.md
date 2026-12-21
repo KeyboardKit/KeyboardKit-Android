@@ -20,6 +20,11 @@ This document covers the current major version. See older versions for older rel
 * `keyboardkit-autocomplete-plugin`'s `Langlot` autocomplete engine now uses the latest Langlot library.
 * `keyboardkit-autocomplete-plugin`'s `Langlot` autocomplete engine now downloads its language files from a new location.
 
+### 🌱 Essentials
+
+* `KeyboardSettings` has a new `spacebarLongPressDelay` setting that defines how long to press space to trigger a long press.
+* `KeyboardSettingsScreen` has a new long press delay stepper in its spacebar section.
+
 ### 💬 Callouts
 
 * `KeyboardCalloutSettings` has a new `actionCalloutDelay` setting that defines how long to press a key to show an action callout.
@@ -27,7 +32,7 @@ This document covers the current major version. See older versions for older rel
 * `KeyboardCalloutSettings` has a new `isActionCalloutEnabled` setting that can be used to disable action callouts.
 * `KeyboardCalloutSettingsScreen` is a new screen that can be used to manage callout settings.
 * `KeyboardAppHomeScreen` now links to the new `KeyboardCalloutSettingsScreen`.
-* `KeyboardAccessibilitySettingsScreen` has a new long press section with the action callout delay.
+* `KeyboardAccessibilitySettingsScreen` has a new long press section with the action callout and spacebar delays.
 * `KeyboardAccessibilitySettingsScreen` now uses a "Buttons" title for its first section.
 * `KeyboardLocalization` has a new `callouts` property with localized callout texts.
 * `LongPressEffect` has a new `timeout` parameter.
