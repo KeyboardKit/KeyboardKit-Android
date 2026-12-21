@@ -46,9 +46,11 @@ This document covers the current major version. See older versions for older rel
 
 ### 🎨 Themes
 
+* `KeyboardTheme` has a new `.physical` theme collection that mimics classic hardware keyboards.
 * `KeyboardTheme` has a new `.playful` theme collection with cotton candy, cuppy cake and neon nights styles.
 * `KeyboardTheme` button styles now support borders and shadows, as well as a separate system key text color.
 * `KeyboardTheme` button styles now have a `background` style that can define an image for each button type.
+* `KeyboardBackgroundStyle` has a new `texture` that repeats a small image to fill the background.
 
 
 
