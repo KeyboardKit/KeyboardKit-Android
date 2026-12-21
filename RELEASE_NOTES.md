@@ -48,6 +48,7 @@ This document covers the current major version. See older versions for older rel
 
 * `KeyboardTheme` has a new `.playful` theme collection with cotton candy, cuppy cake and neon nights styles.
 * `KeyboardTheme` button styles now support borders and shadows, as well as a separate system key text color.
+* `KeyboardTheme` button styles now have a `background` style that can define an image for each button type.
 
 
 
