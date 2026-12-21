@@ -44,6 +44,11 @@ This document covers the current major version. See older versions for older rel
 * `KeyboardCalloutSettings` `.actionCalloutDelay` is used as the long press delay for all keys except space.
 * `KeyboardCalloutSettingsScreen` is a new settings screen that can be used to manage input and action callout settings.
 
+### 🎨 Themes
+
+* `KeyboardTheme` has a new `.playful` theme collection with cotton candy, cuppy cake and neon nights styles.
+* `KeyboardTheme` button styles now support borders and shadows, as well as a separate system key text color.
+
 
 
 ## 0.1
