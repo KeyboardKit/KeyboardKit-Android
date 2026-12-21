@@ -30,6 +30,10 @@ This document covers the current major version. See older versions for older rel
 ### ♿️ Accessibility
 
 * `KeyboardAccessibilitySettingsScreen` has a new "long press" section with action callout and spacebar delays.
+* `KeyboardAccessibilitySettings` has a new `.isHighContrastEnabled` setting that increases the keyboard contrast.
+* `KeyboardAccessibilitySettingsScreen` has a new "Increase Contrast" toggle for the new high contrast setting.
+* `KeyboardView` now increases its contrast when the system contrast (Android 14+) or the new setting is enabled.
+* `KeyboardPreview` now shows an increased contrast when the system contrast (Android 14+) or the new setting is enabled.
 
 ### 📱 App
 
