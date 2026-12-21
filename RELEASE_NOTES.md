@@ -32,6 +32,8 @@ This document covers the current major version. See older versions for older rel
 * `KeyboardCalloutSettings` has a new `isActionCalloutEnabled` setting that can be used to disable action callouts.
 * `KeyboardCalloutSettingsScreen` is a new screen that can be used to manage callout settings.
 * `KeyboardAppHomeScreen` now links to the new `KeyboardCalloutSettingsScreen`.
+* `KeyboardAppHomeScreenVisibility` has new, nested types for each section, e.g. `FeatureSettingsSection`.
+* `KeyboardAppHomeScreenVisibility` section properties now use these types instead of `Boolean`.
 * `KeyboardAccessibilitySettingsScreen` has a new long press section with the action callout and spacebar delays.
 * `KeyboardAccessibilitySettingsScreen` now uses a "Buttons" title for its first section.
 * `KeyboardLocalization` has a new `callouts` property with localized callout texts.
