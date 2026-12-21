@@ -12,6 +12,29 @@ This document covers the current major version. See older versions for older rel
 
 
 
+## 11.4
+
+### 💡 Autocomplete
+
+* `keyboardkit-autocomplete-plugin`'s `Langlot` autocomplete engine now supports 20+ languages.
+* `keyboardkit-autocomplete-plugin`'s `Langlot` autocomplete engine now uses the latest Langlot library.
+* `keyboardkit-autocomplete-plugin`'s `Langlot` autocomplete engine now downloads its language files from a new location.
+
+### 💬 Callouts
+
+* `KeyboardCalloutSettings` has a new `actionCalloutDelay` setting that defines how long to press a key to show an action callout.
+* `KeyboardCalloutSettings.actionCalloutDelay` is used as long press delay for all keys except space, and is by default 0.5 seconds.
+* `KeyboardCalloutSettings` has a new `isActionCalloutEnabled` setting that can be used to disable action callouts.
+* `KeyboardCalloutSettingsScreen` is a new screen that can be used to manage callout settings.
+* `KeyboardAppHomeScreen` now links to the new `KeyboardCalloutSettingsScreen`.
+* `KeyboardAccessibilitySettingsScreen` has a new long press section with the action callout delay.
+* `KeyboardAccessibilitySettingsScreen` now uses a "Buttons" title for its first section.
+* `KeyboardLocalization` has a new `callouts` property with localized callout texts.
+* `LongPressEffect` has a new `timeout` parameter.
+* `timeoutLongPress` is now 500 milliseconds instead of 400, like on iOS.
+
+
+
 ## 0.1
 
 This is the first beta release of KeyboardKit for Android.
