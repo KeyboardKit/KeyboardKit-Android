@@ -40,7 +40,7 @@ Then add KeyboardKit to your app's `build.gradle.kts`:
 
 ```kotlin
 dependencies {
-    implementation("com.keyboardkit:keyboardkit:0.1.0")
+    implementation("com.keyboardkit:keyboardkit:11.4.0")
 }
 ```
 
